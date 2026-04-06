@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Premium furniture store offering luxury sofas, dining sets, bedroom furniture, coffee tables and more. Shop the finest quality furniture at unbeatable prices."/>
+  <title>LuxaHome Furniture | Premium Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- =========== TOP BAR =========== -->
+  <div class="topbar">
+    <div class="topbar-inner container">
+      <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+      <span><i class="fas fa-envelope"></i> info@luxahome.com</span>
+      <span><i class="fas fa-map-marker-alt"></i> Mumbai, India</span>
+    </div>
+  </div>
+
+  <!-- =========== NAVBAR =========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <div class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-couch"></i></span>
+        <div>
+          <span class="logo-main">LuxaHome</span>
+          <span class="logo-sub">FURNITURE</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="nav-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button class="nav-btn" id="cartBtn" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge">3</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for furniture..." autocomplete="off"/>
+        <button id="searchClose"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========== HERO SECTION =========== -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+
+      <div class="slide active" style="background-image: url('images/hero_banner.png')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content container">
+          <span class="slide-tag">New Arrivals 2026</span>
+          <h1 class="slide-title">Crafting <em>Comfort</em><br/>Into Every Space</h1>
+          <p class="slide-desc">Discover handcrafted luxury furniture that transforms your home into a haven of elegance.</p>
+          <div class="slide-actions">
+            <a href="#products" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            <a href="#about" class="btn-outline">Our Story</a>
+          </div>
+          <div class="slide-stats">
+            <div class="stat"><strong>500+</strong><span>Products</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><strong>10K+</strong><span>Happy Customers</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><strong>15+</strong><span>Years Experience</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/store.jpg')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content container">
+          <span class="slide-tag">Our Showroom</span>
+          <h1 class="slide-title">Visit Our <em>Premium</em><br/>Showroom Today</h1>
+          <p class="slide-desc">Experience the finest furniture collection in person at our stunning showroom.</p>
+          <div class="slide-actions">
+            <a href="#contact" class="btn-primary">Get Directions <i class="fas fa-map-marker-alt"></i></a>
+            <a href="#products" class="btn-outline">View Collection</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/reception.jpg')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content container">
+          <span class="slide-tag">Premium Craftsmanship</span>
+          <h1 class="slide-title">Where Design<br/>Meets <em>Luxury</em></h1>
+          <p class="slide-desc">Every piece is crafted with precision and passion for those who demand excellence.</p>
+          <div class="slide-actions">
+            <a href="#categories" class="btn-primary">Explore <i class="fas fa-arrow-right"></i></a>
+            <a href="#contact" class="btn-outline">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+    </div>
+  </section>
+
+  <!-- =========== MARQUEE STRIP =========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>🛋️ Premium Sofas</span>
+      <span>⭐ Free Delivery</span>
+      <span>🪑 Designer Chairs</span>
+      <span>🏠 Bedroom Sets</span>
+      <span>☕ Coffee Tables</span>
+      <span>🎁 Special Offers</span>
+      <span>🛋️ Premium Sofas</span>
+      <span>⭐ Free Delivery</span>
+      <span>🪑 Designer Chairs</span>
+      <span>🏠 Bedroom Sets</span>
+      <span>☕ Coffee Tables</span>
+      <span>🎁 Special Offers</span>
+    </div>
+  </div>
+
+  <!-- =========== HOT DEALS =========== -->
+  <section class="hot-deals section-pad" id="hot-deals">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">🔥 Limited Time</span>
+        <h2 class="section-title">Hot <span class="gold">Deals</span></h2>
+        <p class="section-sub">Exclusive discounts on our bestselling furniture pieces</p>
+      </div>
+
+      <div class="deals-grid">
+        <!-- Featured Large Deal -->
+        <div class="deal-featured glass-card">
+          <div class="deal-img-wrap">
+            <img src="images/sofa1.png" alt="Luxury Sofa Deal" loading="lazy"/>
+          </div>
+          <div class="deal-info">
+            <span class="deal-category">FURNITURE</span>
+            <h3 class="deal-title">SOFA DESIGN</h3>
+            <p class="deal-desc">Handcrafted premium sofas with premium velvet fabric and solid hardwood frame.</p>
+            <div class="deal-price">
+              <span class="price-new">₹24,999</span>
+              <span class="price-old">₹38,000</span>
+              <span class="price-badge">-34%</span>
+            </div>
+            <a href="#products" class="btn-shop">Shop Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Small Grid -->
+        <div class="deals-small-grid">
+          <div class="deal-small glass-card" onclick="openModal('Velvet Arm Chair','₹8,499','images/accent_chair.png','Luxury velvet accent chair with walnut legs. Premium comfort and timeless style.')">
+            <div class="deal-sm-img"><img src="images/accent_chair.png" alt="Accent Chair" loading="lazy"/></div>
+            <div class="deal-sm-info">
+              <h4>Velvet Arm Chair</h4>
+              <div class="sm-price"><span class="price-new-sm">₹8,499</span><span class="badge-sm">-28%</span></div>
+            </div>
+          </div>
+
+          <div class="deal-small glass-card" onclick="openModal('Marble Dining Table','₹42,000','images/dining_table.png','Premium round marble dining table with 6 chairs. Elegant centerpiece for your home.')">
+            <div class="deal-sm-img"><img src="images/dining_table.png" alt="Dining Table" loading="lazy"/></div>
+            <div class="deal-sm-info">
+              <h4>Marble Dining Set</h4>
+              <div class="sm-price"><span class="price-new-sm">₹42,000</span><span class="badge-sm">-20%</span></div>
+            </div>
+          </div>
+
+          <div class="deal-small glass-card" onclick="openModal('Luxury Bedroom Set','₹65,000','images/bedroom_set.png','Complete luxury bedroom furniture set with king bed, side tables and wardrobe.')">
+            <div class="deal-sm-img"><img src="images/bedroom_set.png" alt="Bedroom" loading="lazy"/></div>
+            <div class="deal-sm-info">
+              <h4>Luxury Bedroom Set</h4>
+              <div class="sm-price"><span class="price-new-sm">₹65,000</span><span class="badge-sm">-15%</span></div>
+            </div>
+          </div>
+
+          <div class="deal-small glass-card" onclick="openModal('Coffee Table','₹12,500','images/coffee_table.png','Round marble top coffee table with sleek black metal legs. Perfect for any modern living room.')">
+            <div class="deal-sm-img"><img src="images/coffee_table.png" alt="Coffee Table" loading="lazy"/></div>
+            <div class="deal-sm-info">
+              <h4>Marble Coffee Table</h4>
+              <div class="sm-price"><span class="price-new-sm">₹12,500</span><span class="badge-sm">-22%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== CATEGORIES BANNER =========== -->
+  <section class="categories section-pad" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Browse</span>
+        <h2 class="section-title">Our <span class="gold">Categories</span></h2>
+        <p class="section-sub">Find everything you need to furnish your dream home</p>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card cat-featured" style="background-image:url('images/store.jpg')">
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <span class="cat-tag">Most Popular</span>
+            <h3>SOFA &amp; LOUNGE</h3>
+            <p>Premium sectional &amp; accent sofas</p>
+            <a href="#products" class="cat-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="cat-card" style="background-image:url('images/chairs.jpg')">
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <h3>DESIGNER CHAIRS</h3>
+            <p>Colourful &amp; modern designs</p>
+            <a href="#products" class="cat-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="cat-card" style="background-image:url('images/dining_table.jpg')">
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <h3>DINING SETS</h3>
+            <p>Luxury marble &amp; wood tables</p>
+            <a href="#products" class="cat-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="cat-card" style="background-image:url('images/bedroom_set.png')">
+          <div class="cat-overlay"></div>
+          <div class="cat-content">
+            <h3>BEDROOM</h3>
+            <p>Complete bedroom furniture sets</p>
+            <a href="#products" class="cat-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== DISCOUNT BANNER =========== -->
+  <section class="discount-banner">
+    <div class="discount-inner container">
+      <div class="discount-img">
+        <img src="images/accent_chair.png" alt="Discount Chair" loading="lazy"/>
+        <div class="discount-tag-circle">
+          <span>On Sale</span>
+          <strong>30% OFF</strong>
+        </div>
+      </div>
+      <div class="discount-text">
+        <span class="disc-label">Limited Offer</span>
+        <h2>DISCOUNT <span class="disc-percent">30%</span></h2>
+        <p>Get incredible deals on our premium furniture collection. Offer valid while stocks last. Transform your home without breaking the bank.</p>
+        <ul class="disc-features">
+          <li><i class="fas fa-check-circle"></i> Free delivery across India</li>
+          <li><i class="fas fa-check-circle"></i> Easy EMI available</li>
+          <li><i class="fas fa-check-circle"></i> 5-year warranty</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Claim Offer <i class="fas fa-tag"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== PRODUCTS SECTION =========== -->
+  <section class="products section-pad" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Our Collection</span>
+        <h2 class="section-title">Featured <span class="gold">Products</span></h2>
+        <p class="section-sub">Handpicked quality pieces for every room in your home</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="product-tabs" id="productTabs">
+        <button class="tab-btn active" data-filter="all">All Products</button>
+        <button class="tab-btn" data-filter="sofas">Sofas</button>
+        <button class="tab-btn" data-filter="chairs">Chairs</button>
+        <button class="tab-btn" data-filter="dining">Dining</button>
+        <button class="tab-btn" data-filter="bedroom">Bedroom</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card" data-cat="sofas">
+          <div class="product-img-wrap">
+            <img src="images/sofa1.png" alt="Navy Velvet Sofa" loading="lazy"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Navy Velvet Sofa','₹24,999','images/sofa1.png','Premium navy velvet sofa with solid walnut wood legs. Cloud-like comfort meets timeless elegance.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Navy Velvet Sofa','₹24,999')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+            <span class="prod-badge">New</span>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Sofas</span>
+            <h3 class="prod-name">Navy Velvet Sofa</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(128)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">₹24,999</span>
+              <span class="price-orig">₹38,000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="chairs">
+          <div class="product-img-wrap">
+            <img src="images/accent_chair.png" alt="Velvet Accent Chair" loading="lazy"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Velvet Accent Chair','₹8,499','images/accent_chair.png','Mid-century modern accent chair in vibrant mustard yellow velvet. Perfect statement piece.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Velvet Accent Chair','₹8,499')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+            <span class="prod-badge sale">Sale</span>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Chairs</span>
+            <h3 class="prod-name">Velvet Accent Chair</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(94)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">₹8,499</span>
+              <span class="price-orig">₹11,800</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="dining">
+          <div class="product-img-wrap">
+            <img src="images/dining_table.png" alt="Marble Dining Set" loading="lazy"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Marble Dining Set','₹42,000','images/dining_table.png','Exquisite round marble dining table with 6 solid wood chairs.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Marble Dining Set','₹42,000')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Dining</span>
+            <h3 class="prod-name">Marble Dining Set</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(76)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">₹42,000</span>
+              <span class="price-orig">₹52,500</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="bedroom">
+          <div class="product-img-wrap">
+            <img src="images/bedroom_set.png" alt="Luxury Bedroom Set" loading="lazy"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Luxury Bedroom Set','₹65,000','images/bedroom_set.png','Complete luxury bedroom set including king bed, 2 side tables, and wardrobe.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Luxury Bedroom Set','₹65,000')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+            <span class="prod-badge">Popular</span>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Bedroom</span>
+            <h3 class="prod-name">Luxury Bedroom Set</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(213)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">₹65,000</span>
+              <span class="price-orig">₹76,500</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="dining">
+          <div class="product-img-wrap">
+            <img src="images/coffee_table.png" alt="Marble Coffee Table" loading="lazy"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Marble Coffee Table','₹12,500','images/coffee_table.png','Round marble-top coffee table with sleek matte black metal legs.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Marble Coffee Table','₹12,500')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+            <span class="prod-badge sale">-22%</span>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Tables</span>
+            <h3 class="prod-name">Marble Coffee Table</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(57)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">₹12,500</span>
+              <span class="price-orig">₹16,000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="sofas">
+          <div class="product-img-wrap">
+            <img src="images/store.jpg" alt="Showroom Sofa Collection" loading="lazy" style="object-position:center;"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Showroom Sofa Collection','Custom Pricing','images/store.jpg','Visit our showroom to explore our complete collection of premium sofas.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Showroom Display Sofa','₹29,999')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+            <span class="prod-badge">Showroom</span>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Sofas</span>
+            <h3 class="prod-name">Showroom Collection</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(341)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">Custom</span>
+              <span class="price-orig">Visit Store</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="chairs">
+          <div class="product-img-wrap">
+            <img src="images/chairs.jpg" alt="Designer Chair Collection" loading="lazy"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Designer Chair Collection','₹4,999 onwards','images/chairs.jpg','Colourful modern designer chairs available in multiple styles and colours.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Designer Chair','₹4,999')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+            <span class="prod-badge">Trending</span>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Chairs</span>
+            <h3 class="prod-name">Designer Chair Collection</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(189)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">₹4,999+</span>
+              <span class="price-orig">₹6,500</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="dining">
+          <div class="product-img-wrap">
+            <img src="images/dining_table.jpg" alt="Premium Dining Table" loading="lazy"/>
+            <div class="product-overlay">
+              <button class="prod-action" onclick="openModal('Premium Round Dining Table','₹35,000','images/dining_table.jpg','Our signature round marble dining table — an exquisite centerpiece for family dining.')"><i class="fas fa-eye"></i></button>
+              <button class="prod-action" onclick="addToCart('Round Dining Table','₹35,000')"><i class="fas fa-shopping-bag"></i></button>
+              <button class="prod-action" onclick="addToWishlist(this)"><i class="far fa-heart"></i></button>
+            </div>
+            <span class="prod-badge sale">-20%</span>
+          </div>
+          <div class="product-info">
+            <span class="prod-category">Dining</span>
+            <h3 class="prod-name">Premium Round Dining Table</h3>
+            <div class="prod-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(62)</span>
+            </div>
+            <div class="prod-price">
+              <span class="price-curr">₹35,000</span>
+              <span class="price-orig">₹43,750</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- =========== ABOUT SECTION =========== -->
+  <section class="about section-pad" id="about">
+    <div class="container about-grid">
+      <div class="about-images">
+        <div class="about-img-main">
+          <img src="images/reception.jpg" alt="Our Showroom Reception" loading="lazy"/>
+        </div>
+        <div class="about-img-float glass-card">
+          <i class="fas fa-award"></i>
+          <strong>15+ Years</strong>
+          <span>of Excellence</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-badge">Who We Are</span>
+        <h2 class="section-title">Furniture That Tells <span class="gold">Your Story</span></h2>
+        <p>At LuxaHome, we believe that great furniture is more than just utility — it's an expression of personality. For over 15 years, we've been crafting premium furniture that transforms houses into dream homes.</p>
+        <p>Our curated collection blends timeless craftsmanship with contemporary design, ensuring every piece stands the test of time both in style and quality.</p>
+        <div class="about-features">
+          <div class="feat-item">
+            <div class="feat-icon"><i class="fas fa-tree"></i></div>
+            <div><strong>Sustainable Wood</strong><p>Ethically sourced materials</p></div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon"><i class="fas fa-truck"></i></div>
+            <div><strong>Free Delivery</strong><p>Pan-India doorstep delivery</p></div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon"><i class="fas fa-shield-alt"></i></div>
+            <div><strong>5-Year Warranty</strong><p>On all our products</p></div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon"><i class="fas fa-headset"></i></div>
+            <div><strong>24/7 Support</strong><p>Always here to help</p></div>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary">Get in Touch <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== TESTIMONIALS =========== -->
+  <section class="testimonials section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Reviews</span>
+        <h2 class="section-title">What Our Customers <span class="gold">Say</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card glass-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Absolutely stunning sofa set! The quality exceeded my expectations. The team was extremely helpful and delivery was on time."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">RS</div>
+            <div><strong>Rahul Sharma</strong><span>Mumbai</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card featured-testi">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"The marble dining table is a masterpiece! We get compliments every time someone visits. LuxaHome truly delivers luxury at great value."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">PK</div>
+            <div><strong>Priya Kapoor</strong><span>Delhi</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+          <p>"Visited the showroom and was blown away by the collection. Got my entire bedroom furnished and I couldn't be happier with the result!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AM</div>
+            <div><strong>Anil Mehta</strong><span>Pune</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== NEWSLETTER =========== -->
+  <section class="newsletter">
+    <div class="newsletter-inner container">
+      <div class="news-text">
+        <h2>NEWSLETTER</h2>
+        <p>Subscribe for exclusive offers, new arrivals and design inspiration straight to your inbox.</p>
+      </div>
+      <form class="news-form" id="newsletterForm" onsubmit="subscribeNewsletter(event)">
+        <input type="email" id="newsEmail" placeholder="Enter your email address..." required/>
+        <button type="submit" id="subscribeBtn">SUBSCRIBE <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========== CONTACT SECTION =========== -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gold">Us</span></h2>
+        <p class="section-sub">We'd love to hear from you. Send us a message and we'll respond within 24 hours.</p>
+      </div>
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-wrap glass-card">
+          <h3>Send a Message</h3>
+          <form id="contactForm" onsubmit="submitContact(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Your full name" required/>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 00000 00000" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="your@email.com" required/>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject">
+                <option value="">Select a topic...</option>
+                <option value="order">Place an Order</option>
+                <option value="inquiry">Product Inquiry</option>
+                <option value="delivery">Delivery Query</option>
+                <option value="warranty">Warranty Claim</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell us what you're looking for..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit" id="submitBtn">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="info-card glass-card">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h4>Visit Our Showroom</h4>
+            <p>123, Furniture Lane, Andheri West,<br/>Mumbai, Maharashtra 400053</p>
+          </div>
+          <div class="info-card glass-card">
+            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+            <h4>Call Us</h4>
+            <p>+91 98765 43210<br/>+91 87654 32109</p>
+          </div>
+          <div class="info-card glass-card">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <h4>Email Us</h4>
+            <p>info@luxahome.com<br/>sales@luxahome.com</p>
+          </div>
+          <div class="info-card glass-card">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <h4>Working Hours</h4>
+            <p>Mon – Sat: 10:00 AM – 8:00 PM<br/>Sunday: 11:00 AM – 6:00 PM</p>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== FOOTER =========== -->
+  <footer class="footer">
+    <div class="footer-top container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-icon"><i class="fas fa-couch"></i></span>
+          <div>
+            <span class="logo-main">LuxaHome</span>
+            <span class="logo-sub">FURNITURE</span>
+          </div>
+        </div>
+        <p>Crafting luxury furniture since 2009. Your home deserves nothing but the best.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Interior Design</a></li>
+          <li><a href="#">Home Delivery</a></li>
+          <li><a href="#">Installation</a></li>
+          <li><a href="#">Customisation</a></li>
+          <li><a href="#">After Sales Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="fas fa-map-marker-alt"></i> 123, Furniture Lane, Mumbai</li>
+          <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fas fa-envelope"></i> info@luxahome.com</li>
+          <li><i class="fas fa-clock"></i> Mon–Sat: 10AM – 8PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>© 2026 LuxaHome Furniture. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========== PRODUCT MODAL =========== -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal-box glass-card" id="modalBox">
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-content">
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="" alt="Product"/>
+        </div>
+        <div class="modal-info">
+          <span class="modal-cat">Product Details</span>
+          <h3 id="modalName"></h3>
+          <div class="modal-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            <span>4.5 / 5.0</span>
+          </div>
+          <div class="modal-price" id="modalPrice"></div>
+          <p id="modalDesc"></p>
+          <div class="modal-actions">
+            <button class="btn-primary" onclick="addToCart(document.getElementById('modalName').textContent, document.getElementById('modalPrice').textContent)">
+              <i class="fas fa-shopping-bag"></i> Add to Cart
+            </button>
+            <a href="#contact" class="btn-outline" onclick="closeModal()">
+              <i class="fas fa-phone"></i> Enquire
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========== CART SIDEBAR =========== -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart(event)"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button onclick="toggleCart()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <i class="fas fa-shopping-bag"></i>
+        <p>Your cart is empty</p>
+        <a href="#products" onclick="toggleCart()">Browse Products</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button class="btn-primary" style="width:100%;justify-content:center;" onclick="checkout()">
+        Checkout <i class="fas fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========== TOAST NOTIFICATION =========== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- =========== BACK TO TOP =========== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
